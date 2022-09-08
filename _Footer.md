@@ -1,6 +1,6 @@
 ### API Used by the project: 
 
-[https://demo.mifos.io/fineract-provider/api/v1/](https://demo.mifos.io/fineract-provider/api/v1/)
+[https://mobile.mifos.io/fineract-provider/api/v1/](https://mobile.mifos.io/fineract-provider/api/v1/)
 
 ### API Documentation: 
 
