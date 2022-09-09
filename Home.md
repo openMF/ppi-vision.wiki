@@ -1,4 +1,3 @@
-# Home
 Welcome to the Vision PPI mobile app wiki!
 
 This page has everything to help you get started with the Vision PPI mobile app.
