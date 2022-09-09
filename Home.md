@@ -1,5 +1,8 @@
-# Vision PPI
+# Home
+Welcome to the Vision PPI mobile app wiki!
 
+This page has everything to help you get started with the Vision PPI mobile app.
+## Vision PPI
 <p align="center">
   <img src="https://user-images.githubusercontent.com/41234408/83418285-fa27dc80-a440-11ea-8a66-534812739ce5.png">
 </p>
